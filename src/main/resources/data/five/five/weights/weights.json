@@ -1,0 +1,18 @@
+[
+  {
+    "item": "minecraft:stick",
+    "weight": 1.0
+  },
+  {
+    "item": "minecraft:diamond",
+    "weight": 0.1
+  },
+  {
+    "item": "minecraft:cobblestone",
+    "weight": 1.0
+  },
+  {
+    "item": "minecraft:oak_log",
+    "weight": 0.7
+  }
+]

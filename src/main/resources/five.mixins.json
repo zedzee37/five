@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "zedzee.github.io.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CacheDropMixin",
+  ],
+  "injectors": {
+    "defaultRequire": 1
+	}
+}

@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "five",
+	"version": "${version}",
+	"name": "five",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"zedzee"
+	],
+	"contact": {
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/five/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"zedzee.github.io.Five"
+		],
+		"client": [
+			"zedzee.github.io.FiveClient"
+		]
+	},
+	"mixins": [
+		"five.mixins.json",
+		{
+			"config": "five.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.10",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
